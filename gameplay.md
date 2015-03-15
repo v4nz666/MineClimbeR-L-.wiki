@@ -1,5 +1,3 @@
-## Gameplay
-
 MineClimbeR(L) plays like many roguelikes, with one key difference - it's side-on, so you are affected by gravity. You can get around this, by making use of the rock climbing mechanics.
 - Press the spacebar to set an anchor in the cave wall, and attach yourself to it.
 - Anchors will be placed automatically, as you move around, when connected in this way
