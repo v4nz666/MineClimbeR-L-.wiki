@@ -18,8 +18,8 @@ I've only tested with python 2.7, but, as far as I can tell, it should work with
 **Installation**  
 See the [[Installation]] page for slightly more detailed installation instructions.
 
-
-**How to Play**
+**How to Play**  
+[[Main article|gameplay]]
 - Numpad to move around
 - Space bar to enter "climbing mode"
 - TAB to bring up the inventory
