@@ -31,3 +31,12 @@ You can find some feature addition lists for each day on the following pages:
 [[Day 5]]  
 [[Day 6]]  
 
+**Shortcomings**  
+For the most part, I achieved everything I set out to do for the challenge. There are, however at least a couple known bugs that I just didn't get a chance to address. As far as I know, nothing game-breaking though. They include (but are almost certainly not limited to):
+
+- Sometimes AI path-finding gets out of sorts, and enemies just stay put. I haven't see this in some time, so, it's possible it's no longer an issue, but I have not gone back and specifically addressed it.
+- Arrows sometimes get a bit wonky - they'll immediately veer off and land on the floor sort of beside the player. When it's happening, it will happen over and over, but seems to be fixed by moving around a bit.
+- Sounds play out of turn, sometimes - as I only jacked the sound stuff in on day seven, and as an afterthought, I spent exactly zero time trying to figure out why this happens. Usually in the depths of the mines, a bunch of the different sound effects will play, haphazardly, and without any rhyme or reason. I've heard the death sound, which is only triggered in one very distinct spot in the code, so, I've got no idea what's going on here
+- Ai sometimes gets to take endless turns. Seems to only happen in rare cases, when you're clipped in to the anchors and ropes. The enemy ai seems to get a chance to update itself on every frame, rather than when the player actually takes a turn, as it should be. Seems to sort itself out after a couple seconds. Must be setting the turnTaken flag incorrectly, somewhere :/
+
+As far as I know, that's it, but, please, let me know if you find any more. You may submit an issue in this repository.
