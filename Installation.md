@@ -1,8 +1,8 @@
 Installation should be quite straightforward.
 
-**Requirements**
-[Python 2.7](https://python.org) (though, I **think** 3.X should work, too)
-[PyGame](https://pygame.org)
+**Requirements**  
+- [Python 2.7](https://python.org) (though, I **think** 3.X should work, too)
+- [PyGame](https://pygame.org)
 
 Once those are in place, 
 
