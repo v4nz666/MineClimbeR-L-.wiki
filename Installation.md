@@ -17,3 +17,11 @@ Once those are in place,
 Start the game up with  
 `python main.py`  
 from the installation directory.
+
+##### Stand alone executables
+
+A zip file, containing everything you need to run the game on a windows system can be found at http://putmax.com/?id=zWLQx2eM (click the green "Download File" button).
+
+    $ md5sum MineClimbeR.zip  
+    dc0821843839201ccff43ab54ba4c851  MineClimbeR.zip
+
